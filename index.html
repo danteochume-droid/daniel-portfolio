@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Ochume | Freelance Portfolio</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    
+    /* Navigation */
+    header { background: var(--card); box-shadow: 0 1px 4px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
+    nav { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; }
+    nav .logo { font-weight: 700; font-size: 1.25rem; color: var(--primary); }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; }
+    nav a { text-decoration: none; color: var(--text); font-weight: 500; transition: color 0.2s; }
+    nav a:hover { color: var(--accent); }
+
+    /* Hero Section */
+    .hero { max-width: 1100px; margin: 3rem auto; padding: 0 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 2.5rem; }
+    .hero-text { flex: 1 1 500px; }
+    .hero-text h1 { font-size: 2.5rem; color: var(--primary); margin-bottom: 0.5rem; }
+    .hero-text h2 { font-size: 1.25rem; color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
+    .hero-text p { color: var(--muted); margin-bottom: 1.5rem; }
+    .btn { display: inline-block; background: var(--accent); color: #fff; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; margin-right: 0.75rem; }
+    .btn-outline { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
+    .hero-img { flex: 0 0 260px; text-align: center; }
+    .hero-img img { width: 250px; height: 250px; object-fit: cover; border-radius: 50%; border: 5px solid var(--card); box-shadow: 0 8px 20px rgba(0,0,0,0.12); background: #cbd5e1; }
+
+    /* Dashboard Stats */
+    .container { max-width: 1100px; margin: 2.5rem auto; padding: 0 1.5rem; }
+    .section-title { font-size: 1.75rem; color: var(--primary); margin-bottom: 1.25rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.25rem; margin-bottom: 3rem; }
+    .stat-card { background: var(--card); padding: 1.5rem; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); text-align: center; }
+    .stat-card h3 { font-size: 2rem; color: var(--accent); }
+    .stat-card p { color: var(--muted); font-weight: 500; }
+
+    /* Cards Grid (Jobs & Certificates) */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+    .card { background: var(--card); padding: 1.5rem; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+    .card h3 { color: var(--primary); margin-bottom: 0.5rem; }
+    .card .meta { font-size: 0.85rem; color: var(--accent); font-weight: 600; margin-bottom: 0.75rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    /* Resume Section */
+    .resume-box { background: var(--card); padding: 2rem; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 3rem; }
+    .resume-item { margin-bottom: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--accent); }
+    .skills-list { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+    .skill-tag { background: #e0e7ff; color: var(--primary); padding: 0.35rem 0.85rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+
+    /* Footer */
+    footer { background: var(--primary); color: #fff; text-align: center; padding: 2rem 1rem; margin-top: 4rem; }
+    footer a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Daniel Ochume</div>
+      <ul>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#jobs">Jobs</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home / Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm Daniel Ochume</h1>
+      <h2>Virtual Assistant, Data Entry & Web Specialist</h2>
+      <p>Detail-oriented freelancer helping businesses streamline operations, manage CRM data, write SEO content, and maintain accurate records on time.</p>
+      <a href="#contact" class="btn">Hire Me</a>
+      <a href="resume.pdf" class="btn btn-outline" download>Download Resume</a>
+    </div>
+    <div class="hero-img">
+      <!-- Replace profile.jpg with your actual photo file -->
+      <img src="profile.jpeg" alt="Daniel Ochume Profile Photo" />
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Dashboard Metrics -->
+    <h2 id="dashboard" class="section-title">Freelance Dashboard</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>2+ Years</h3>
+        <p>Freelance Experience</p>
+      </div>
+      <div class="stat-card">
+        <h3>25+</h3>
+        <p>Completed Jobs</p>
+      </div>
+      <div class="stat-card">
+        <h3>5+</h3>
+        <p>Verified Certificates</p>
+      </div>
+      <div class="stat-card">
+        <h3>100%</h3>
+        <p>On-Time Delivery</p>
+      </div>
+    </div>
+
+    <!-- Completed Jobs -->
+    <h2 id="jobs" class="section-title">Featured Jobs & Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>E-Commerce Product Data Entry & CRM Cleanup</h3>
+        <div class="meta">Virtual Assistance • Data Management</div>
+        <p>Organized and cleaned over 1,500 customer records and product listings in spreadsheets and CRM tools with zero formatting errors.</p>
+      </div>
+      <div class="card">
+        <h3>SEO Article & Blog Content Writing</h3>
+        <div class="meta">Content Writing • SEO</div>
+        <p>Researched and wrote engaging, search-optimized articles tailored to boost organic reader traffic and audience retention.</p>
+      </div>
+      <div class="card">
+        <h3>Executive Calendar & Inbox Management</h3>
+        <div class="meta">Admin Support • Operations</div>
+        <p>Managed daily client scheduling, email filtering, and follow-up tracking to save busy founders 10+ hours per week.</p>
+      </div>
+    </div>
+
+    <!-- Certificates -->
+    <h2 id="certificates" class="section-title">Certificates & Training</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Digital Skills & Freelancing Certification</h3>
+        <div class="meta">Ajira Digital • Verified</div>
+        <p>Completed intensive training in virtual assistance, online work management, and client communication.</p>
+      </div>
+      <div class="card">
+        <h3>Environmental Sustainability Masterclass</h3>
+        <div class="meta">Crust EcoNetwork • Cohort 3</div>
+        <p>Certified participant in sustainability practices, research methodology, and project coordination.</p>
+      </div>
+      <div class="card">
+        <h3>Research Design & Data Methods</h3>
+        <div class="meta">Academic & Professional Workshop</div>
+        <p>Trained in structured data collection, analysis, and professional documentation.</p>
+      </div>
+    </div>
+
+    <!-- Resume -->
+    <h2 id="resume" class="section-title">Resume & Core Skills</h2>
+    <div class="resume-box">
+      <div class="resume-item">
+        <h3>Freelance Virtual Assistant & Data Specialist</h3>
+        <p class="meta">Self-Employed (Upwork, Fiverr & Direct Clients) | 2024 – Present</p>
+        <p>Delivering remote administrative support, spreadsheet modeling, lead tracking, and web content creation for international and local clients.</p>
+      </div>
+      <div class="resume-item">
+        <h3>B.Sc. in Agriculture Extension and Education</h3>
+        <p class="meta">Kibabii University | Ongoing (2nd Year)</p>
+        <p>Developing strong analytical, communication, and project management skills alongside digital freelancing.</p>
+      </div>
+      <h3>Technical & Freelance Skills</h3>
+      <div class="skills-list">
+        <span class="skill-tag">Data Entry & Excel</span>
+        <span class="skill-tag">CRM Management</span>
+        <span class="skill-tag">SEO Writing</span>
+        <span class="skill-tag">HTML / CSS / Python</span>
+        <span class="skill-tag">Calendar & Email Admin</span>
+        <span class="skill-tag">Web Research</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+<!-- Contact Section -->
+  <section id="contact" class="container" style="margin-top: 3rem;">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="grid">
+      <!-- Direct Contact Card -->
+      <div class="card">
+        <h3>Get In Touch</h3>
+        <p style="margin-bottom: 1rem;">Available for freelance projects, virtual assistance, data entry, and web support.</p>
+        <p style="margin-bottom: 0.5rem;"><strong>Email:</strong> <a href="mailto:danteochume@gmail.com" style="color: var(--accent);">danteochume@gmail.com</a></p>
+        <p style="margin-bottom: 1.25rem;"><strong>Phone / WhatsApp:</strong> <a href="tel:+254794153958" style="color: var(--accent);">+254 794 153 958</a></p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+          <a href="https://wa.me/254794153958" target="_blank" class="btn" style="background: #16a34a; margin: 0;">Chat on WhatsApp</a>
+          <a href="mailto:danteochume@gmail.com" class="btn btn-outline" style="margin: 0;">Send an Email</a>
+        </div>
+      </div>
+
+      <!-- Quick Message Form -->
+      <div class="card">
+        <h3>Send a Quick Message</h3>
+        <form action="https://api.web3forms.com/submit" method="POST" style="display: flex; flex-direction: column; gap: 0.75rem;">
+  <input type="hidden" name="access_key" value="afb845c3-e51b-4938-8ae8-6b3a826299e0" />
+  <input type="text" name="name" placeholder="Your Name" required style="padding: 0.65rem; border: 1px solid #cbd5e1; border-radius: 6px;" />
+  <input type="email" name="email" placeholder="Your Email Address" required style="padding: 0.65rem; border: 1px solid #cbd5e1; border-radius: 6px;" />
+  <textarea name="message" rows="3" placeholder="How can I help with your project?" required style="padding: 0.65rem; border: 1px solid #cbd5e1; border-radius: 6px;"></textarea>
+  <button type="submit" class="btn" style="border: none; cursor: pointer; width: fit-content;">Send Message</button>
+</form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Daniel Ochume. All rights reserved.</p>
+  </footer>
+</body>
+</html>
